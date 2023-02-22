@@ -1,5 +1,3 @@
-Welcome to the BioDB wiki!
-
 # Machine Learning
 
 ## Deep learning
