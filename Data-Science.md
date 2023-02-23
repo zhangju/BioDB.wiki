@@ -10,6 +10,8 @@
 
 1. Model CNN, Transformer, transfer learning, RNN
 * CNN
+  * a convolution layer that has several filters to perform the convolution operation
+
 * Transformer
 * transfer learning
 * RNN
